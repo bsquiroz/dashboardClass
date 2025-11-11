@@ -1,0 +1,59 @@
+# ======================
+# ✅ ENTORNOS VIRTUALES
+# ======================
+venv/
+.env/
+.venv/
+
+# ======================
+# ✅ ARCHIVOS DE PYTHON
+# ======================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# ======================
+# ✅ ARCHIVOS SENSIBLES
+# ======================
+*.env
+*.key
+*.secret
+
+# ======================
+# ✅ JUPYTER / NOTEBOOKS
+# ======================
+.ipynb_checkpoints/
+
+# ======================
+# ✅ LOGS
+# ======================
+*.log
+
+# ======================
+# ✅ SISTEMAS OPERATIVOS
+# ======================
+# macOS
+.DS_Store
+# Windows
+Thumbs.db
+
+# ======================
+# ✅ EDITORES
+# ======================
+# VSCode
+.vscode/
+.history/
+
+# ======================
+# ✅ ARCHIVOS TEMPORALES
+# ======================
+*.tmp
+*.temp
+*.cache
+
+# ======================
+# ✅ LIBRERÍAS INSTALADAS
+# ======================
+# (recuerda: solo se sube `requirements.txt`)
+pip-wheel-metadata/
